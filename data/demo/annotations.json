@@ -1,0 +1,317 @@
+{
+  "license": "CC0-1.0 synthetic demo",
+  "frames": [
+    {
+      "frame_id": "frame_00",
+      "image": "frame_00.png",
+      "grip_anchor": [
+        161,
+        128
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          66,
+          190
+        ],
+        [
+          254,
+          92
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          66,
+          190
+        ],
+        "shaft": [
+          161,
+          128,
+          66,
+          190
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_01",
+      "image": "frame_01.png",
+      "grip_anchor": [
+        163,
+        127
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          77,
+          186
+        ],
+        [
+          252,
+          97
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          77,
+          186
+        ],
+        "shaft": [
+          163,
+          127,
+          77,
+          186
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_02",
+      "image": "frame_02.png",
+      "grip_anchor": [
+        165,
+        126
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          88,
+          182
+        ],
+        [
+          250,
+          102
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          88,
+          182
+        ],
+        "shaft": [
+          165,
+          126,
+          88,
+          182
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_03",
+      "image": "frame_03.png",
+      "grip_anchor": [
+        167,
+        125
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          99,
+          178
+        ],
+        [
+          248,
+          107
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          99,
+          178
+        ],
+        "shaft": [
+          167,
+          125,
+          99,
+          178
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_04",
+      "image": "frame_04.png",
+      "grip_anchor": [
+        169,
+        124
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          110,
+          174
+        ],
+        [
+          246,
+          112
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          110,
+          174
+        ],
+        "shaft": [
+          169,
+          124,
+          110,
+          174
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_05",
+      "image": "frame_05.png",
+      "grip_anchor": [
+        171,
+        123
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          121,
+          170
+        ],
+        [
+          244,
+          117
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          121,
+          170
+        ],
+        "shaft": [
+          171,
+          123,
+          121,
+          170
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_06",
+      "image": "frame_06.png",
+      "grip_anchor": [
+        173,
+        122
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          132,
+          166
+        ],
+        [
+          242,
+          122
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          132,
+          166
+        ],
+        "shaft": [
+          173,
+          122,
+          132,
+          166
+        ]
+      }
+    },
+    {
+      "frame_id": "frame_07",
+      "image": "frame_07.png",
+      "grip_anchor": [
+        175,
+        121
+      ],
+      "body_scale": 104.0,
+      "candidate_endpoints": [
+        [
+          143,
+          162
+        ],
+        [
+          240,
+          127
+        ],
+        [
+          235,
+          181
+        ],
+        [
+          79,
+          72
+        ]
+      ],
+      "ground_truth": {
+        "clubhead": [
+          143,
+          162
+        ],
+        "shaft": [
+          175,
+          121,
+          143,
+          162
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Article title: MonoClub: Pose-Guided Joint Localisation of Golf Clubhead and Shaft in Monocular Swing Video
+Journal: Multimedia Systems
+Corresponding author: Rui Luo (ruiluo@cityu.edu.hk)
+
+Online Resource 1: Minimal reproducibility code and synthetic demonstration data.
+
+This archive contains a compact, runnable implementation of joint club candidate
+scoring and temporal candidate selection, plus an eight-frame CC0 synthetic
+sequence with annotations. It is intended to document the input/output format
+and inference logic described in the manuscript. It does not include the full
+experimental video dataset, trained production checkpoints, or full training
+pipeline, which remain subject to permissions and institutional approval.
